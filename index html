@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sena Sarı | İlgi Alanlarım</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background-color: #f6f4fb;
+      color: #2d2d2d;
+      line-height: 1.6;
+      padding: 24px 16px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+      overflow: hidden;
+    }
+    header {
+      background: linear-gradient(135deg, #e6ddf2, #f5e1d6);
+      padding: 40px 32px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2rem;
+      color: #222;
+      margin-bottom: 6px;
+    }
+    header p {
+      font-size: 1.05rem;
+      color: #4a4a4a;
+    }
+    main { padding: 32px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #faf8fd;
+      border: 1px solid #ebe4f5;
+      border-radius: 14px;
+      padding: 22px;
+    }
+    .icon { font-size: 1.8rem; margin-bottom: 10px; }
+    .card h2 {
+      font-size: 1.2rem;
+      color: #3f3351;
+      margin-bottom: 8px;
+    }
+    .card p { font-size: 0.95rem; color: #555; }
+    .link-box {
+      margin-top: 28px;
+      padding: 16px;
+      background: #faf3ee;
+      border-radius: 12px;
+      text-align: center;
+      font-size: 0.95rem;
+    }
+    .link-box a {
+      color: #7c4d35;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    footer {
+      text-align: center;
+      padding: 18px;
+      background: #f6f4fb;
+      font-size: 0.85rem;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>İlgi Alanlarım</h1>
+      <p>Sena Sarı • Müzik, Dizi ve Oyun</p>
+    </header>
+
+    <main>
+      <div class="grid">
+        <div class="card">
+          <div class="icon">🎵</div>
+          <h2>Müzik</h2>
+          <p>Günün her anında müzik dinlemeyi seviyorum. Ders çalışırken, yolda yürürken ya da dinlenirken farklı türlerde listeler keşfetmek bana iyi geliyor.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon">🎬</div>
+          <h2>Dizi</h2>
+          <p>Boş zamanlarımda sürükleyici hikâyelere sahip yerli ve yabancı dizileri takip etmek, yeni yapımlar keşfetmek en sevdiğim aktivitelerden biri.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon">🎮</div>
+          <h2>Oyun</h2>
+          <p>Kafa dağıtmak ve keyifli vakit geçirmek için oyun oynamaktan hoşlanıyorum. Hem tek başıma hem arkadaşlarla vakit geçirmek için güzel bir mola oluyor.</p>
+        </div>
+      </div>
+
+      <div class="link-box">
+        Özgeçmiş sayfam için: <a href="https://senasari45.github.io">← Özgeçmiş (CV) Sitesi</a>
+      </div>
+    </main>
+
+    <footer>
+      © 2026 Sena Sarı | Sosyal Hizmetler Bölümü
+    </footer>
+  </div>
+</body>
+</html>
